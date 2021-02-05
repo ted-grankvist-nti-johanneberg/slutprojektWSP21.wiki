@@ -12,7 +12,7 @@ Jag hann inte komma särskilt långt på databasen
 #### - Vad du skall göra för att förbättra det som gick mindre bra
 Inte använda lika många fönster och liknande, samt även använda stationär dator istället då det är lättare för mig 
 att jobba via den, med flera skärmar och bättre mus osv osv osv.
-####- Vad du skall göra nästa gång
+#### - Vad du skall göra nästa gång
 Bygga klart databasen och börja jobba på grundläggande crud-funktionalitet.
 
 
