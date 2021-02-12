@@ -18,11 +18,16 @@ Bygga klart databasen och börja jobba på grundläggande crud-funktionalitet.
 
 ### - V6
 #### - Vad du har gjort idag
+Byggt klart databasen och lärt mig en del om MVC. Jag har även skapat layout.slim och gjort lite mer i mappstrukturen.
 #### - Vad som gick bra idag
+Att bygga min relationstabell och att fixa till mitt ER-diagram som innehöll en relationstabell för mycket (kardinaliteten krävde inte en relationstabell utan räckte med en främmande nyckel hos en entitet, p.g.a en-till-många relation)
 #### - Vad som gick mindre bra/dåligt idag
+Saker och ting gick inte så fort för att jag återigen får försöka komma ihåg all syntax som vi lärt oss, det är mycket att komma ihåg och
+man får göra lite saker i taget.
 #### - Vad du skall göra för att förbättra det som gick mindre bra
+Fokusera på en sak specifikt istället för att försöka se helheten i all kod direkt, således att jag inte håller på att förstå allt samtidigt utan särskilt stor framgång istället för att fokusera på en sak i taget.
 ####- Vad du skall göra nästa gång
-
+Börja bygga in grundläggande crud-funktionalitet i applikationen.
 
 ### - V8
 #### - Vad du har gjort idag
