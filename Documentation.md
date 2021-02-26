@@ -12,7 +12,6 @@ Jag hann inte komma särskilt långt på databasen
 #### - Vad du skall göra för att förbättra det som gick mindre bra
 Inte använda lika många fönster och liknande, samt även använda stationär dator istället då det är lättare för mig 
 att jobba via den, med flera skärmar och bättre mus osv osv osv.
-
 #### - Vad du skall göra nästa gång
 Bygga klart databasen och börja jobba på grundläggande crud-funktionalitet.
 
@@ -27,7 +26,7 @@ Saker och ting gick inte så fort för att jag återigen får försöka komma ih
 man får göra lite saker i taget.
 #### - Vad du skall göra för att förbättra det som gick mindre bra
 Fokusera på en sak specifikt istället för att försöka se helheten i all kod direkt, således att jag inte håller på att förstå allt samtidigt utan särskilt stor framgång istället för att fokusera på en sak i taget.
-####- Vad du skall göra nästa gång
+#### - Vad du skall göra nästa gång
 Börja bygga in grundläggande crud-funktionalitet i applikationen.
 
 ### - V8
@@ -35,6 +34,6 @@ Börja bygga in grundläggande crud-funktionalitet i applikationen.
 #### - Vad som gick bra idag
 #### - Vad som gick mindre bra/dåligt idag
 #### - Vad du skall göra för att förbättra det som gick mindre bra
-####- Vad du skall göra nästa gång
+#### -Vad du skall göra nästa gång
 
 
