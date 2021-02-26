@@ -31,9 +31,14 @@ Börja bygga in grundläggande crud-funktionalitet i applikationen.
 
 ### - V8
 #### - Vad du har gjort idag
+Idag har jag arbetat främst en del med databasen men också att få igång förstasidan på hemsidan, skapat några funktioner i model.rb och skapat en fullbordad registreringssida, med en del felhantering och validering.
 #### - Vad som gick bra idag
+Jag fick bättre koll på hur jag skall arbeta vidare i projektet och hur jag skall gå tillväga (delvis genom en del samtal med lärare där jag skapade mig en bättre bild av hur jag skall göra angående vissa aspekter av applikationen - t.ex. vad skall ingå vart i MVC.)
 #### - Vad som gick mindre bra/dåligt idag
+Jag hade fortfarande många flikar uppe och hade lite svårt med att komma igång, eftersom det kändes som att jag behövde zooma ut så himla mycket för att få en helhetsförståelse för uppgiften nu när jag inte arbetat med uppgiften på två veckor. Dessutom har det varit svårt att jobba med skoldatorn.
 #### - Vad du skall göra för att förbättra det som gick mindre bra
-#### -Vad du skall göra nästa gång
+Framförallt byta till stationär dator där jag har fler skärmar och bättre skrivbord samt mus => möjliggör effektivare arbete. Samtidigt skall jag tänka på att kanske göra lite småändringar under veckan (innan nästa lektion) så att jag känner att jag inte tappat bort mig tills nästa lektion, dvs att jag har god koll på min projektplan och struktur mm.
+#### - Vad du skall göra nästa gång
+Bygga login-sidan och funktionalitet samt börja på lite delsidor som navigerar en till olika subs, och i sin tur börja tänka på/arbeta med strukturen hos olika subs mm.
 
 
