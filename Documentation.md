@@ -41,4 +41,19 @@ Framförallt byta till stationär dator där jag har fler skärmar och bättre s
 #### - Vad du skall göra nästa gång
 Bygga login-sidan och funktionalitet samt börja på lite delsidor som navigerar en till olika subs, och i sin tur börja tänka på/arbeta med strukturen hos olika subs mm.
 
+### - V9
+#### - Vad du har gjort idag
+Idag har jag arbetat främst med en del förändringar på registreringarbetet och skapat en standardslimfil till meddelanden som kan innehålla olika content beroende på typ av felmeddelande eller annat meddelande - således slipper jag att ha onödigt många slim-filer. Dessutom har jag skapat hela login-funktionaliteten (inkl massa validering och authentication) och inlett "hubben".
+#### - Vad som gick bra idag
+Jag fick lagt en grund för CRUD-funktionaliteten som nu kommer att vara lättare att bygga då jag har ett användarsystem på plats. Dessutom har jag lyckats få saker att fungera i enlighet med MVC på ett bra sätt.
+#### - Vad som gick mindre bra/dåligt idag
+Jag hade lite svårigheter med vad som bör hållas i app.rb och vad som bör hållas i model.rb, men i övrigt gick MVC-aspekten ganska bra.
+Under genomgången av inner-join förstod jag inte till 100% hur det fungerade men jag tror att när jag väl behövder använda mig av det kommer jag lättare att förstå det då nu när jag fått det introducerat för mig.
+#### - Vad du skall göra för att förbättra det som gick mindre bra
+Jag skall tänka på att komma igång direkt och inte hålla på med att tänka allt för mycket i början, utan att fortsatt planera i slutet av lektionen istället för början - det tar för mycket tid ibland.
+#### - Vad du skall göra nästa gång
+Bygga en fungerade hub för alla användare och skapa så att man kan kan se sina subs och kan skapa nya subs mm, Explore-delen tar jag en bit efter att jag fått igång sidan med posts i subs och kommentarer på posts:en. Tanken är att man skapar post i ett eget formulär där man också fyller i till vilken subreddit den skall postas i (och sedan skickas man direkt till subredditen), medan man skapar nya subreddits under "my subs" sidan.
+
+
+
 
