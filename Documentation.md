@@ -54,6 +54,20 @@ Jag skall tänka på att komma igång direkt och inte hålla på med att tänka 
 #### - Vad du skall göra nästa gång
 Bygga en fungerade hub för alla användare och skapa så att man kan kan se sina subs och kan skapa nya subs mm, Explore-delen tar jag en bit efter att jag fått igång sidan med posts i subs och kommentarer på posts:en. Tanken är att man skapar post i ett eget formulär där man också fyller i till vilken subreddit den skall postas i (och sedan skickas man direkt till subredditen), medan man skapar nya subreddits under "my subs" sidan.
 
+### - V10
+#### - Vad du har gjort idag
+Börjat bygga grundläggande CRUD funktionalitet och börjat bygga in lite kardinalitet mellan olika entiteter, såsom mellan users och posts.
+....
+
+#### - Vad som gick bra idag
+
+#### - Vad som gick mindre bra/dåligt idag
+
+#### - Vad du skall göra för att förbättra det som gick mindre bra
+
+#### - Vad du skall göra nästa gång
+
+
 
 
 
