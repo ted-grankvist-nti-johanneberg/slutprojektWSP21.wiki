@@ -56,16 +56,20 @@ Bygga en fungerade hub för alla användare och skapa så att man kan kan se sin
 
 ### - V10
 #### - Vad du har gjort idag
-Börjat bygga grundläggande CRUD funktionalitet och börjat bygga in lite kardinalitet mellan olika entiteter, såsom mellan users och posts.
-....
+Jag har börjat bygga grundläggande CRUD funktionalitet och börjat bygga in lite kardinalitet mellan olika entiteter, såsom mellan users och posts. Jag har även fixat till inloggningsystemet och sessions-systemet således att forumet går att åtkomma som gästanvändare. Dessutom har  lagt till en funktionalitet som tillåter inloggade användare att inte behöva logga ut och in om de stänger ner webbsidan och sedan går in på den igen (kort efter).
+(I början av lektionen installerade jag alla gems och db browser på min stationära dator vilket tog några minuter också)
 
 #### - Vad som gick bra idag
-
+Det gick bra att använda sessions i applikationen och jag fick saker att flyta på bättre än tidigare, d.v.s att jag inte behöver kolla 
+upp "hur gjorde man nu igen" lika ofta, vilket lett till att jag kan arbeta snabbare och effektivare.
 #### - Vad som gick mindre bra/dåligt idag
-
+Jag fick lite problem med att vissa funktionsanrop inte ville fungera ibland, men då 
+märkte jag att det var små buggar som jag missat fixa eller dylikt åtgärdbart.
 #### - Vad du skall göra för att förbättra det som gick mindre bra
-
+Delvis använda byebug samt noggrant läsa igenom de rader där jag får error för att lättare kunna se vart det har gått fel.
 #### - Vad du skall göra nästa gång
+Jag skall fortsatt bygga explore-sidan och hantera kardinalitet, jobba mycket med databasinteraktion och en del CRUD.
+
 
 
 
