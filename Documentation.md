@@ -71,6 +71,29 @@ Delvis använda byebug samt noggrant läsa igenom de rader där jag får error f
 Jag skall fortsatt bygga explore-sidan och hantera kardinalitet, jobba mycket med databasinteraktion och en del CRUD.
 
 
+### - V11
+#### - Vad du har gjort idag
+Byggt vidare på explore-sidan där jag med hjälp av lite annorlunda SQL-anrop och flera egenkodade hjälpfunktioner lyckats skapa
+en funktion som kan ta fram en lista med alla subs ordnade efter hur många prenumenanter som de har (vilket framgår i tabellen/enheten subs_users_rel). 
+Varje hash i arrayen har varit en sub, och array[0] ger hashen till den sub med flest prenumenranter, och också antalet prenumeranter osv.
+Med hjälp av detta har jag kunnat bygga en top 5 list sub och även en "all subs list" till explore sidan.
+Dessutom har jag hjälp en klasskamrat under en längre tid och vi löste problem han hade haft i två veckor vilket jag ansog var tid väl spenderat. 
+
+#### - Vad som gick bra idag
+Att jobba med nya typer av SQL-anrop och förstå mig på dem genom att använd DB-broswers egna "SQL executer". Med hjälp av den kunde 
+jag lättare förstå hur jag skulle använda mig av den nyinlärda SQL-syntaxen.
+
+#### - Vad som gick mindre bra/dåligt idag
+Det har varit lite svårt att veta om jag bryter mot Restfull routes eller inte, och ibland anser jag att jag strukturerat enligt rest men känner mig ändå lite osäker. Eftersom rest ofta handlar om specifika enheter som mappar i views kan det inte alltid appliceras på andra format där man har ex olika sidor med flera enheter från databasen som uppvisas och interagerar med varandra.
+
+#### - Vad du skall göra för att förbättra det som gick mindre bra
+Fråga och diskutera med om Restful routes med lärare.
+
+#### - Vad du skall göra nästa gång
+Jag skall fortsatt bygga explore-sidan och hantera kardinalitet, jobba mycket med databasinteraktion och en del CRUD. Tanken är jag först skall
+skapa "most commented posts today" kolumnen i explore sidan, men sedan fortsätta vidare på "my subs" och så vidare.
+
+
 
 
 
