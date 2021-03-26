@@ -77,7 +77,7 @@ Byggt vidare på explore-sidan där jag med hjälp av lite annorlunda SQL-anrop 
 en funktion som kan ta fram en lista med alla subs ordnade efter hur många prenumenanter som de har (vilket framgår i tabellen/enheten subs_users_rel). 
 Varje hash i arrayen har varit en sub, och array[0] ger hashen till den sub med flest prenumenranter, och också antalet prenumeranter osv.
 Med hjälp av detta har jag kunnat bygga en top 5 list sub och även en "all subs list" till explore sidan.
-Dessutom har jag hjälp en klasskamrat under en längre tid och vi löste problem han hade haft i två veckor vilket jag ansog var tid väl spenderat. 
+Dessutom har jag hjälp en klasskamrat under en längre tid och vi löste problem han hade haft i två veckor vilket jag ansåg vara väl spenderad tid. 
 
 #### - Vad som gick bra idag
 Att jobba med nya typer av SQL-anrop och förstå mig på dem genom att använd DB-broswers egna "SQL executer". Med hjälp av den kunde 
