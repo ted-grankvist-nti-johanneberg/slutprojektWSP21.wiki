@@ -70,7 +70,6 @@ Delvis använda byebug samt noggrant läsa igenom de rader där jag får error f
 #### - Vad du skall göra nästa gång
 Jag skall fortsatt bygga explore-sidan och hantera kardinalitet, jobba mycket med databasinteraktion och en del CRUD.
 
-
 ### - V11
 #### - Vad du har gjort idag
 Byggt vidare på explore-sidan där jag med hjälp av lite annorlunda SQL-anrop och flera egenkodade hjälpfunktioner lyckats skapa
@@ -91,10 +90,25 @@ Fråga och diskutera med om Restful routes med lärare.
 
 #### - Vad du skall göra nästa gång
 Jag skall fortsatt bygga explore-sidan och hantera kardinalitet, jobba mycket med databasinteraktion och en del CRUD. Tanken är jag först skall
-skapa "most commented posts today" kolumnen i explore sidan, men sedan fortsätta vidare på "my subs" och så vidare.
+skapa "hottest post" kolumnen i explore sidan, men sedan fortsätta vidare på "my subs" och så vidare.
+
+### - V12
+#### - Vad du har gjort idag
+Idag har jag börjat på hottest post och även ändrat en del knappar, samt ändrat en del småsaker på applikationen som gett upphov till buggar.
+
+#### - Vad som gick bra idag
+Att
 
 
+#### - Vad som gick mindre bra/dåligt idag
+Jag har försökt skapa flexboxes m.h.a css för mina olika divvar på explore sidan (vill inte att allt bara skall komma staplat neråt utan och ha cirka 75% av viewport width blankt/white-space.) Dock har en del buggar uppstått då jag försöker tilldela divvar klasser och texten i divven överlappar nav-baren av någon anledning. Dessutom var det svårt att hitta mycket information om slim och denna bugg.
 
+#### - Vad du skall göra för att förbättra det som gick mindre bra
+Prata med Emil och fråga klasskamrater och se ifall samma sak hänt dem eller om det kan vara någon annan bugg, såväl som att försöka hitta mer om det online. Till vidare kan jag fortsatt bygga webbapplikationen utan att bry mig om design och html/css struktur, då jag i ett senare skede kan bygga flexboxar och så vidare, och då det är bättre att fokusera på databasinteraktion och funktionalitet nu.
+
+
+#### - Vad du skall göra nästa gång
+Bygga klart hottest posts sidan och sedan börja bygga på "My subs" samt börja implementera profilbilder och bildhantering.
 
 
 
