@@ -111,4 +111,22 @@ Prata med Emil och fråga klasskamrater och se ifall samma sak hänt dem eller o
 Bygga klart hottest posts sidan och sedan börja bygga på "My subs" samt börja implementera profilbilder och bildhantering.
 
 
+### - V15
+#### - Vad du har gjort idag
+Idag har jag skapat min create funktionalitet för posts.
+
+#### - Vad som gick bra idag
+Jag fick option-taggen att fungera bra med en .each loop för att printa ut val till användaren för således att hen kan välja vilken subreddit posten skall postas i. 
+
+
+#### - Vad som gick mindre bra/dåligt idag
+När jag arbetade med option-tagen råkade jag missa ett solklart syntax fel då jag försökte få ut värdet på en nyckel i en hash subreddit genom att skriva subreddit[:id] istället för subreddit["id"], som orsakade mycket tid lagd på felsökning innan jag identifierade det uppenbara felet.
+
+#### - Vad du skall göra för att förbättra det som gick mindre bra
+Framförallt skall jag tänka på att felsöka mera och kanske använda byebug på någon sätt, eftersom det var på detta vis jag efter tid upptäckte att subreddit[:id] => nil och på så vis kunde komma ihåg att nyckeln inte skall skriva :id utan "id" i detta fall. Alltså är det viktigt att undersöka värdena på allt de man försöker fixa.
+
+
+#### - Vad du skall göra nästa gång
+Nästa gång skall jag bygga klart "hot posts" som jag redan gjort en del på i model.rb, vilket kommer att gå
+lättare nu när jag har implementerat ett system för "publish_date", vilket gör att jag kan skapa och använda ett par posts för att testa min hot-posts funktionalitet.
 
