@@ -130,3 +130,5 @@ Framförallt skall jag tänka på att felsöka mera och kanske använda byebug p
 Nästa gång skall jag bygga klart "hot posts" som jag redan gjort en del på i model.rb, vilket kommer att gå
 lättare nu när jag har implementerat ett system för "publish_date", vilket gör att jag kan skapa och använda ett par posts för att testa min hot-posts funktionalitet.
 
+
+
